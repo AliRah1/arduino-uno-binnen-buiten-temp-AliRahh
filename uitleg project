@@ -1,0 +1,35 @@
+Binnen- en Buitenthermometer Project
+
+Doel van het project:
+Het doel van dit project is het meten van de temperatuur zowel binnen als buiten en het realtime tonen van deze waarden op een LCD-display. Dit combineert het gebruik van sensoren, een microcontroller en displaytechnologie.
+
+Gebruikte componenten:
+
+Arduino UNO
+
+BME280 (binnen sensor)
+
+DHT11 (buiten sensor)
+
+16×2 LCD met I2C interface
+
+Jumper wires en eventueel een breadboard
+
+Werking:
+
+De Arduino leest de temperatuur van de BME280 (binnen) en DHT11 (buiten).
+
+De meetwaarden worden via I2C naar het LCD-display gestuurd.
+
+De LCD toont continu de actuele binnen- en buitentemperatuur, met updates elke paar seconden.
+
+Bijzondere punten:
+
+Het project maakt gebruik van de I2C-bus, waardoor meerdere apparaten (LCD en sensor) dezelfde twee draden gebruiken.
+
+Een kleine trimmer op de I2C LCD-module regelt het contrast, zodat de tekst duidelijk zichtbaar is.
+
+Dit project is uitbreidbaar, bijvoorbeeld met luchtvochtigheidsmeting, alarm bij bepaalde temperaturen, of datalogging.
+
+Conclusie:
+Het project laat zien hoe een microcontroller meerdere sensoren kan aansturen en informatie kan weergeven. Het is een eenvoudige maar complete introductie tot het werken met sensoren, I2C-communicatie en displays in embedded systemen.
